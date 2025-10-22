@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Weather-app/static/css/main.6d401ca1.css",
+    "main.js": "/Weather-app/static/js/main.c5e1df67.js",
+    "static/js/453.63261c35.chunk.js": "/Weather-app/static/js/453.63261c35.chunk.js",
+    "static/media/clouds.png": "/Weather-app/static/media/clouds.058d1121e95348721a5e.png",
+    "index.html": "/Weather-app/index.html",
+    "main.6d401ca1.css.map": "/Weather-app/static/css/main.6d401ca1.css.map",
+    "main.c5e1df67.js.map": "/Weather-app/static/js/main.c5e1df67.js.map",
+    "453.63261c35.chunk.js.map": "/Weather-app/static/js/453.63261c35.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6d401ca1.css",
+    "static/js/main.c5e1df67.js"
+  ]
+}
